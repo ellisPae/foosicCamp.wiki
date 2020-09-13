@@ -2,7 +2,7 @@
 
 
 
-**# Artist Page**#
+** Artist Page**
 
 
 
