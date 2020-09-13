@@ -1,1 +1,2 @@
-Welcome to the placeholder wiki!
+Welcome to the {Placeholder} wiki!
+{Placeholder} is a clone of Bandcamp.
