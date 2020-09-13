@@ -1,6 +1,13 @@
 {Placeholder} provides is an online marketplace where aspiring artists can share their work to world. We provide a 
 
-**# Artist page**
+
+
+**# Artist Page**#
+
+
+
+
+
 Song player
 Search
 Upload/download songs
