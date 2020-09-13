@@ -1,6 +1,4 @@
-Welcome to the {Placeholder} wiki!
-{Placeholder} is a 
-
+### MVP List
 Artist page
 Song player
 Search
