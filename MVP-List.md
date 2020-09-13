@@ -1,4 +1,4 @@
-{Placeholder} provides is an online platform where aspiring artists can share their work to world.
+{Placeholder} is an online platform where aspiring artists can share their work to world.
 
 
 ## 1. Account
