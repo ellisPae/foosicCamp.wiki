@@ -1,15 +1,15 @@
-{Placeholder} provides is an online marketplace where aspiring artists can share their work to world. We provide a 
+{Placeholder} provides is an online platform where aspiring artists can share their work to world.
 
 
 ## 1. Account
 * A user can register an account under three types:
-> > > > > * Fan
-> > > > > * Artist
-> > > > > * Record Label
+> > > * Fan
+> > > * Artist
+> > > * Record Label
 * User can log in and log out
 * Only after a successful login will certain features be available such as:
-> > > > > * Subscription to Artist(s)
-> > > > > * As artist: Uploading of content 
+> > > * Subscription to Artist(s)
+> > > * As artist: Uploading of content 
 
 
 
@@ -25,7 +25,7 @@
 * Additional features within the Song Player that allows user to:
 > > > * Purchase the song
 > > > * Add the song to a wishlist
-> > > * To listen to more content that is similar to one selected
+> > > * To listen to similar content to the one selected
 
 ## 4. Search
 * A consistent nav menu
@@ -45,5 +45,5 @@
 ### Purchase songs
 * A user can add the selected content onto cart and is able to purchase the items in the cart
 ### Follows
-* Any type of User Account is able to follow Artists
+* A user is able to follow Artists
 
