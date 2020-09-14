@@ -70,7 +70,7 @@
 | Column Name 	| Data Type 	|             Details            	|
 |:-----------:	|:---------:	|:------------------------------:	|
 | id          	| integer   	| not null, primary key          	|
-| user_id     	| integer   	| not null, foreign key indexed  	|
+| fan_id     	| integer   	| not null, foreign key indexed  	|
 | created_at  	| datetime  	| not null                       	|
 | updated_at  	| datetime  	| not null                       	|
 
