@@ -57,6 +57,13 @@
 | updated_at   	| datetime  	| not null                       	|
 
 
+## Genres
+| Column Name 	| Data Type 	|             Details            	|
+|:-----------:	|:---------:	|:------------------------------:	|
+| id          	| integer   	| not null, primary key          	|
+| type          | string   	| not null         	|
+
+
 ## Wishlists
 | Column Name 	| Data Type 	| Details               	|
 |-------------	|-----------	|-----------------------	|
