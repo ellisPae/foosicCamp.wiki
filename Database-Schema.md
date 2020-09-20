@@ -1,17 +1,5 @@
-## Fans
-|   Column Name   	| Data Type 	|          Details          	|
-|:---------------:	|:---------:	|:-------------------------:	|
-| id              	| integer   	| not null, primary key     	|
-| username        	| string    	| not null, unique, indexed 	|
-| email           	| string    	| not null, unique, indexed 	|
-| password_digest 	| string    	| not null, unique          	|
-| session_token   	| string    	| not null, unique          	|
-| created_at      	| datetime  	| not null                  	|
-| updated_at      	| datetime  	| not null                  	|
 
-
-
-## Artists
+## User
 |   Column Name   	| Data Type 	|          Details          	|
 |:---------------:	|:---------:	|:-------------------------:	|
 | id              	| integer   	| not null, primary key     	|
@@ -58,10 +46,13 @@
 
 
 ## Genres
-| Column Name 	| Data Type 	|             Details            	|
-|:-----------:	|:---------:	|:------------------------------:	|
-| id          	| integer   	| not null, primary key          	|
-| type          | string   	| not null         	|
+| Column Name 	| Data Type 	|             Details            |
+|:-----------:	|:---------:	|:------------------------------:|
+| id          	| integer   	| not null, primary key          |
+| type          | string   	| not null         	         |
+| created_at   	| datetime  	| not null                       |
+| updated_at   	| datetime  	| not null                       |
+
 
 
 ## Wishlists
