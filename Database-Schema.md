@@ -19,7 +19,7 @@
 | id            	| integer   	| not null, primary key          	|
 | artist_id     	| integer   	| not null, foreign key, indexed 	|
 | album_id      	| integer   	| foreign key, indexed          	|
-| genre_id      	| integer   	| not_null, foreign key, indexed          	|
+| genre_id      	| integer   	| not_null, foreign key, indexed        |
 | title          	| string    	| not null                       	|
 | price         	| integer   	| not null                       	|
 | plays          	| integer      	|                                	|      
@@ -38,7 +38,7 @@
 | artist_id    	| integer   	| not null, foreign key, indexed 	|
 | title         | string    	| not null                       	|
 | price        	| integer   	| not null                       	|
-| genre_id      | integer    	| not null                       	|
+| genre_id      | integer    	| not null, foreign key, indexed                       	|
 | release_date 	| date      	|                                	|
 | description  	| text      	|                                	|
 | credits      	| text      	|                                	|
