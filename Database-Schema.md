@@ -7,7 +7,7 @@
 | username        	| string    	| not null, unique, indexed 	|
 | password_digest 	| string    	| not null                  	|
 | session_token   	| string    	| not null, unique          	|
-| genre_id           	| string    	| not null                  	|
+| genre_id           	| string    	| not null, foreign key, indexed                  	|
 | location        	| string    	|	                        |
 | created_at      	| datetime  	| not null                  	|
 | updated_at      	| datetime  	| not null                  	|
@@ -19,7 +19,7 @@
 | id            	| integer   	| not null, primary key          	|
 | artist_id     	| integer   	| not null, foreign key, indexed 	|
 | album_id      	| integer   	| foreign key, indexed          	|
-| genre_id      	| integer   	| foreign key, indexed          	|
+| genre_id      	| integer   	| not_null, foreign key, indexed          	|
 | title          	| string    	| not null                       	|
 | price         	| integer   	| not null                       	|
 | plays          	| integer      	|                                	|      
