@@ -5,10 +5,10 @@
 | id              	| integer   	| not null, primary key     	|
 | email           	| string    	| not null, unique, indexed 	|
 | username        	| string    	| not null, unique, indexed 	|
-| location        	| string    	|	                        |
-| genre           	| string    	| not null                  	|
 | password_digest 	| string    	| not null                  	|
 | session_token   	| string    	| not null, unique          	|
+| genre_id           	| string    	| not null                  	|
+| location        	| string    	|	                        |
 | created_at      	| datetime  	| not null                  	|
 | updated_at      	| datetime  	| not null                  	|
 
